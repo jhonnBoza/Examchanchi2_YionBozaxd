@@ -1,0 +1,140 @@
+[
+  {
+    "model": "pets.owner",
+    "pk": 1,
+    "fields": {
+      "name": "María González",
+      "phone": "+34 612 345 678",
+      "email": "maria.gonzalez@email.com",
+      "address": "Calle Mayor 123, Madrid",
+      "created_at": "2024-01-15T10:30:00Z",
+      "updated_at": "2024-01-15T10:30:00Z"
+    }
+  },
+  {
+    "model": "pets.owner",
+    "pk": 2,
+    "fields": {
+      "name": "Carlos Rodríguez",
+      "phone": "+34 678 901 234",
+      "email": "carlos.rodriguez@email.com",
+      "address": "Avenida de la Paz 45, Barcelona",
+      "created_at": "2024-01-16T14:20:00Z",
+      "updated_at": "2024-01-16T14:20:00Z"
+    }
+  },
+  {
+    "model": "pets.owner",
+    "pk": 3,
+    "fields": {
+      "name": "Ana Martín",
+      "phone": "+34 655 123 456",
+      "email": "ana.martin@email.com",
+      "address": "Plaza del Sol 78, Valencia",
+      "created_at": "2024-01-17T09:15:00Z",
+      "updated_at": "2024-01-17T09:15:00Z"
+    }
+  },
+  {
+    "model": "pets.pet",
+    "pk": 1,
+    "fields": {
+      "name": "Max",
+      "species": "dog",
+      "breed": "Golden Retriever",
+      "age": 3,
+      "weight": 25.5,
+      "color": "Dorado",
+      "owner": 1,
+      "is_vaccinated": true,
+      "notes": "Muy juguetón y sociable",
+      "created_at": "2024-01-15T10:35:00Z",
+      "updated_at": "2024-01-15T10:35:00Z"
+    }
+  },
+  {
+    "model": "pets.pet",
+    "pk": 2,
+    "fields": {
+      "name": "Luna",
+      "species": "cat",
+      "breed": "Siamés",
+      "age": 2,
+      "weight": 4.2,
+      "color": "Blanco y marrón",
+      "owner": 1,
+      "is_vaccinated": true,
+      "notes": "Le gusta dormir en lugares altos",
+      "created_at": "2024-01-15T10:40:00Z",
+      "updated_at": "2024-01-15T10:40:00Z"
+    }
+  },
+  {
+    "model": "pets.pet",
+    "pk": 3,
+    "fields": {
+      "name": "Rocky",
+      "species": "dog",
+      "breed": "Pastor Alemán",
+      "age": 5,
+      "weight": 32.0,
+      "color": "Negro y marrón",
+      "owner": 2,
+      "is_vaccinated": true,
+      "notes": "Muy protector y leal",
+      "created_at": "2024-01-16T14:25:00Z",
+      "updated_at": "2024-01-16T14:25:00Z"
+    }
+  },
+  {
+    "model": "pets.pet",
+    "pk": 4,
+    "fields": {
+      "name": "Nemo",
+      "species": "fish",
+      "breed": "Pez Payaso",
+      "age": 1,
+      "weight": 0.1,
+      "color": "Naranja y blanco",
+      "owner": 2,
+      "is_vaccinated": false,
+      "notes": "Vive en acuario de 50 litros",
+      "created_at": "2024-01-16T14:30:00Z",
+      "updated_at": "2024-01-16T14:30:00Z"
+    }
+  },
+  {
+    "model": "pets.pet",
+    "pk": 5,
+    "fields": {
+      "name": "Coco",
+      "species": "bird",
+      "breed": "Cacatúa",
+      "age": 4,
+      "weight": 0.8,
+      "color": "Blanco",
+      "owner": 3,
+      "is_vaccinated": false,
+      "notes": "Habla algunas palabras en español",
+      "created_at": "2024-01-17T09:20:00Z",
+      "updated_at": "2024-01-17T09:20:00Z"
+    }
+  },
+  {
+    "model": "pets.pet",
+    "pk": 6,
+    "fields": {
+      "name": "Bella",
+      "species": "rabbit",
+      "breed": "Holandés Enano",
+      "age": 1,
+      "weight": 1.2,
+      "color": "Blanco y negro",
+      "owner": 3,
+      "is_vaccinated": true,
+      "notes": "Muy activa y curiosa",
+      "created_at": "2024-01-17T09:25:00Z",
+      "updated_at": "2024-01-17T09:25:00Z"
+    }
+  }
+]
